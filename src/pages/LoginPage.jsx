@@ -3,11 +3,13 @@ import { useState } from "react";
 import logo from "../assets/image.png"
 import { FaWallet } from "react-icons/fa";
 import "../styles/Login.css"
+import { useTheme } from "../context/TheameContext";
 
 
 
 function LoginPage() {
     const navigate = useNavigate();
+    const { theame } = useTheme();
 
     const [formData, setFormData]= useState({
         name: "",
@@ -51,7 +53,7 @@ const handleSubmit= (e) => {
 };
 
     return(
-     <div className="login-page">
+     <div className={`login-page ${theame}`}>
         {/* LEFT SECTION */}
         <div className="login-left">
             <img src={logo} alt="Logo" />

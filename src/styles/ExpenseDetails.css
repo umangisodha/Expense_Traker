@@ -1,9 +1,32 @@
 .expense-details{
     max-width: 700px;
+    min-height: calc(100vh - 70px);
     margin: 50px auto;
     padding: 0 15px;
     font-family: "Segoe UI",'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
+.expense-details.dark {
+    color: #f9fafb;
+}
+
+.expense-details.dark h1,
+.expense-details.dark .details-card span,
+.expense-details.dark .details-card p {
+    color: #f9fafb;
+}
+
+.expense-details.dark .details-card {
+    background: #1f2937;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    border-left-color: #7b9cff;
+}
+
+.expense-details.dark .details-card p {
+    border-bottom-color: #4b5563;
+}
+
+
 
 
 .expense-details h1 {
@@ -16,7 +39,7 @@
 
 /* Card */
 .details-card {
-    Background: liner-gradient(145deg,#ffffff,#f4f6fb);
+    background: linear-gradient(145deg,#ffffff,#f4f6fb);
     padding: 30px;
     border-radius: 14px;
     box-shadow: 0 12px 28px rgba(0,0,0,0.08);

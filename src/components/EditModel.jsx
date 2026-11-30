@@ -1,8 +1,10 @@
 
 import { useEffect, useState } from "react";
 import "../styles/EditModel.css";
+import { useTheme } from "../context/TheameContext";
 
 function EditModel({ editId, onClose, onUpdate }) {
+  const { theame } = useTheme();
   const [formData, setFormData] = useState({
     id: editId,
     amount: "",
@@ -69,7 +71,7 @@ function EditModel({ editId, onClose, onUpdate }) {
 
   return (
     <div className="model">
-      <div className="form-box">
+      <div className={`form-box ${theame}`} >
         <form onSubmit={handleUpdate}>
           <h1>Edit Expense</h1>
 

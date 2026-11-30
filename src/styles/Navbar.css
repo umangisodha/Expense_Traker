@@ -1,7 +1,7 @@
 
 /*main*/
 .main-container{
-    background-color: #5A7ACD;
+    background-color: var(--primary);
     width: 100%;
 }
 
@@ -69,16 +69,12 @@
 }
 
 /*Theme button*/
-.theme-toggle{
+.theam-toggle{
     width: 36px;
     height: 36px;
-
-
-
-    
     border: none;
     background: transparent;
-    color: #ffffff;
+    color: #0c0a0a;
     cursor: pointer;
     font-size: 20px;
     display: flex;
@@ -87,7 +83,7 @@
     transition: all 0.3s ease;
 }
 
-.theme-toggle:hover{
+.theam-toggle:hover{
     color: #FEB05D;
     transform: scale(1.1);
 }

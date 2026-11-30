@@ -5,6 +5,10 @@
     font-family: "Segoe UI", sans-serif;
  }
 
+ .login-page.dark {
+    background: #111827;
+ }
+
 /* LEFT SIDE */
  .login-left {
     width:  50%;
@@ -15,6 +19,15 @@
     align-items: center;
     padding: 60px;
     text-align: center;
+ }
+
+ .login-page.dark .login-left {
+    background-color: #1f2937;
+ }
+
+ .login-page.dark .login-left h1,
+ .login-page.dark .login-left p {
+    color: #f9fafb;
  }
 
 .login-left img {
@@ -42,6 +55,10 @@
     align-items: center;
 }
 
+.login-page.dark .login-right {
+   background: #111827;
+}
+
 /* FORM CARD */
 .login-card {
     width: 420px;
@@ -49,6 +66,22 @@
     padding: 40px;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.login-page.dark .login-card {
+   background-color: #1f2937;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.login-page.dark .app-title,
+.login-page.dark label {
+   color: #f9fafb;
+}
+
+.login-page.dark .login-card input {
+   background: #374151;
+   color: #f9fafb;
+   border-color: #4b5563;
 }
 
 /* HEADER */

@@ -3,9 +3,11 @@ import '../styles/ExpenseForm.css'
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {v4 as uuidv4} from "uuid";
+import { useTheme } from '../context/TheameContext';
 
 export default function ExpenseForm() {
 const  navigate = useNavigate();
+const { theame } = useTheme();
     const [formData, setFormData] = useState({
         amount: '',
         description: '',
@@ -53,7 +55,7 @@ const  navigate = useNavigate();
          navigate("/");   
     }
     return (
-        <div className="expenseform">
+        <div className={`expenseform ${theame}`}>
             <form onSubmit={handleSubmit}>
                 <h1>Expense Form</h1>
 

@@ -24,10 +24,10 @@ function ConformationModel(
                 <p>{message}</p>
 
                 <div className="confirmation-buttons">
-                    <button type="button" className="confirmation-cancel" onclick={onclick}>
+                    <button type="button" className="confirmation-cancel" onClick={onCancel}>
                         {cancelText}
                     </button>
-                    <button type="button" className="confirmation-delete" onclick={onConfirm}>
+                    <button type="button" className="confirmation-delete" onClick={onConfirm}>
                         {confirmText}
                     </button>
                 </div>

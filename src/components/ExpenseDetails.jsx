@@ -1,8 +1,10 @@
 import {useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import '../styles/ExpenseDetails.css'
+import { useTheme } from "../context/TheameContext";
 
 function ExpenseDetails(){
+     const { theame } = useTheme();
      const {id} =useParams();
     const [expense, setExpense] =useState(null);
       
@@ -15,14 +17,14 @@ function ExpenseDetails(){
     },[id] );
    return(
    <>
-               <div className="expense-details">
+               <div className={`expense-details ${theame}`}>
                  <h1>Expense Details</h1>
 
                  <div className="details-card">
                     <p><strong>Amount:</strong> {expense?.amount}</p>
                     <p><strong>Description:</strong> {expense?.description}</p>
-                    <p><storng>Date:</storng> {expense?.date}</p>
-                    <p><storng>Category:</storng> {expense?.category}</p>
+                    <p><strong>Date:</strong> {expense?.date}</p>
+                    <p><strong>Category:</strong> {expense?.category}</p>
                  </div>
                </div>
    </>)

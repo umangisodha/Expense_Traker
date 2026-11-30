@@ -8,6 +8,25 @@
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.00);
 }
 
+.ExpenseList.dark {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+.ExpenseList.dark .list-search h1,
+.ExpenseList.dark td {
+    color: #ffffff;
+}
+
+.ExpenseList.dark td {
+    background-color: #374151;
+    border-bottom-color: #4b5563;
+}
+
+.ExpenseList.dark tr:hover td {
+    background-color: #4b5563;
+}
+
 /*Header + search*/
 .list-search{
     display: flex;
@@ -46,6 +65,17 @@
 .list-search input:focus{
     border-color: #5A7ACD;
     box-shadow: 0 0 0 2px rgba(90, 122 205, 0.15);
+}
+
+.ExpenseList.dark .list-search select,
+.ExpenseList.dark .list-search input {
+    background-color: #4b5563;
+    color: #ffffff;
+    border-color: #6b7280;
+}
+
+.ExpenseList.dark .list-help {
+    color: #d1d5db;
 }
 
 /*Table*/

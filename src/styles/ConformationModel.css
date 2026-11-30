@@ -22,6 +22,15 @@
     text-align: center;
 }
 
+:root[data-theme="dark"] .confirmation-model {
+    background: #1f2937;
+}
+
+:root[data-theme="dark"] .confirmation-model h2,
+:root[data-theme="dark"] .confirmation-model p {
+    color: #f9fafb;
+}
+
 .confirmation-model h2 {
     margin: 0 0 12px;
     color: #333;
@@ -59,7 +68,7 @@
 .confirmation-cancel:hover {
     background-color: #6b7280;
 }
-.confirmation-delete:hove {
+.confirmation-delete:hover {
     background: #b91c1c;
 }
 
