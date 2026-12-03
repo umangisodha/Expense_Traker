@@ -23,7 +23,6 @@
     z-index: 1001;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
-
 .form-box.dark{
     background-color: #374151;
 }
@@ -101,7 +100,7 @@
 }
 
 /* Cancel Button */
-.model-btn .cancle{
+.model-btn .cancel{
     flex: 1;
     padding: 12px;
     border: none;

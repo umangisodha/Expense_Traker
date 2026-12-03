@@ -1,5 +1,5 @@
-import '../styles/ConformationModel.css'
-import { useTheme } from '../context/ThemeContext'
+import { useTheme } from "../context/ThemeContext";
+import "../styles/ConformationModel.css";
 
 function ConformationModel({
   title = "Confirm Action",
@@ -22,18 +22,25 @@ function ConformationModel({
       >
         <h2 id="confirmation-title">{title}</h2>
         <p>{message}</p>
-
         <div className="confirmation-buttons">
-          <button type="button" className="confirmation-cancel" onClick={onCancel}>
+          <button
+            type="button"
+            className="confirmation-cancel"
+            onClick={onCancel}
+          >
             {cancelText}
           </button>
-          <button type="button" className="confirmation-delete" onClick={onConfirm}>
+          <button
+            type="button"
+            className="confirmation-delete"
+            onClick={onConfirm}
+          >
             {confirmText}
           </button>
         </div>
       </div>
     </div>
-  )
+  );
 }
 
-export default ConformationModel
+export default ConformationModel;

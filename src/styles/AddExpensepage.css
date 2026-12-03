@@ -1,0 +1,12 @@
+.add-expense-page {
+    min-height: calc(100vh - 70px);
+    padding-top: 1px;
+    background: var(--page-bg);
+    color: var(--text-primary);
+    transition: background-color 0.25s ease;
+}
+
+.add-expense-page.dark {
+    background-color: #1f2937;
+    color: #ffffff;
+}
