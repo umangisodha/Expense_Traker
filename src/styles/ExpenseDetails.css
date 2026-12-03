@@ -1,0 +1,97 @@
+/* page layout */
+.expense-details{
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 15px;
+    font-family: "Segoe UI", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.expense-details.dark{
+    min-height: calc(100vh - 70px);
+    max-width: none;
+    margin: 0;
+    padding: 50px 15px;
+    background: #1f2937;
+}
+
+/* Title */
+.expense-details h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2B2A2A;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.expense-details.dark h1,
+.expense-details.dark strong,
+.expense-details.dark span{
+    color: #ffffff;
+}
+
+/* Card */
+.details-card{
+    background: linear-gradient(145deg, #ffffff, #f4f6fb );
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #5A7ACD;
+}
+
+.expense-details.dark .details-card{
+    max-width: 700px;
+    margin: auto;
+    background: #374151;
+    border-left-color: #feb05d;
+}
+
+/* Details rows*/
+.details-card p{
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    padding: 12px 0;
+    margin: 0;
+    border-bottom: 1px solid #eaeaeaea;
+    color: #333;
+}
+
+.expense-details.dark .details-card p{
+    border-bottom-color: #4b5563;
+}
+
+.details-card p:last-child{
+    border-bottom: none;
+}
+
+/* Label */
+.details-card strong{
+    color: #2B2A2A;
+    font-weight: 600;
+}
+
+/* Value highlight */
+.details-card span{
+    color: #2B2A2A;
+    font-weight: 500;
+}
+
+/* Back button */
+.btn-back{
+    display: block;
+    margin: 30px auto 0;
+    background: linear-gradient(135, #5A7ACD, #7B9BFF);
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(90, 122, 205, 0.4);
+}

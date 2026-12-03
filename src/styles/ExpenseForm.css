@@ -1,16 +1,14 @@
-
-
 /* Main form container */
-.expenseform {
+.expenseform{
     width: 380px;
     background-color: #ffffff;
     padding: 32px;
     margin: 60px auto;
     border-radius: 14px;
-    box-shadow: 0 10px  28px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
 }
 
-/* Title */
+/* Tital */
 .expenseform h1{
     text-align: center;
     margin-bottom: 25px;
@@ -28,24 +26,24 @@
     font-weight: 500;
 }
 
-/*Input & select*/
+/* Inputs & select */
 .expenseform input,
-.expenseform select {
+.expenseform select{
     width: 100%;
     margin-top: 10px;
-    padding:  12px;
+    padding: 12px;
     border-radius: 8px;
     border: 1px solid #dcdcdc;
     font-size: 14px;
-    transition:  all 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 /* Focus state */
 .expenseform input:focus,
-.expenseform select:focus {
+.expenseform select:focus{
     outline: none;
     border-color: #5A7ACD;
-    box-shadow: 0 0 0 2px rgba(90,122,205,0.2);
+    box-shadow: 0 0 0 2px rgba(90, 122, 205, 0.2);
 }
 
 /* Select cursor */
@@ -53,7 +51,7 @@
     cursor: pointer;
 }
 
-/*Button container */
+/* Button container */
 .btn{
     margin-top: 30px;
     display: flex;
@@ -74,11 +72,12 @@
     transition: 0.3s;
 }
 
-/*Button hover */
+/* Button hover */
 .btn button:hover{
     background-color: #FEB05D;
     color: #2B2A2A;
 }
+
 /* Button active */
 .btn button:active{
     transform: scale(0.98);
@@ -91,3 +90,86 @@
 
 
 
+
+
+
+/* Table Light Mode */
+
+.expense-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    color: #2b2a2a;
+}
+
+.expense-table th {
+    background: #243b55;
+    color: white;
+    padding: 14px;
+}
+
+.expense-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Table Dark Mode */
+
+.expense-table.dark {
+    background: #374151;
+    color: white;
+}
+
+.expense-table.dark th {
+    background: #111827;
+    color: white;
+}
+
+.expense-table.dark td {
+    border-bottom: 1px solid #64748b;
+}
+
+/* Dark Mode Hover */
+
+.expense-table.dark tr:hover {
+    background: #475569;
+}
+
+/* Light Mode Hover */
+
+.expense-table tr:hover {
+    background: #eaf0f6;
+}
+
+
+/* Dark Mode - Expense Form */
+
+.expenseform.dark {
+    background-color: #374151;
+    color: white;
+}
+
+.expenseform.dark h1 {
+    color: white;
+}
+
+.expenseform.dark label {
+    color: white;
+}
+
+.expenseform.dark input,
+.expenseform.dark select {
+    background-color: #1f2937;
+    color: white;
+    border: 1px solid #64748b;
+}
+
+.expenseform.dark input::placeholder {
+    color: #cbd5e1;
+}
+
+.expenseform.dark input:focus,
+.expenseform.dark select:focus {
+    border-color: #FEB05D;
+    box-shadow: 0 0 0 2px rgba(254, 176, 93, 0.2);
+}

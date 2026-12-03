@@ -1,12 +1,17 @@
 import ExpenseForm from "../components/ExpenseForm";
-import Navbar from "../components/Navbar";
+import { useTheme } from "../context/ThemeContext";
+import "../styles/AddExpensePages.css";
 
-export default function AddExpensepage ()
-{
+export default function AddExpensepages (){
+    const{ theme } = useTheme();
+
     return(
-    <>
-    <Navbar/>
-    <ExpenseForm/>
-    </>
+    <div className={`addExpense-page ${theme}`}>
+    
+        
+        <ExpenseForm/>
+       
+    </div>
+    
     );
 }

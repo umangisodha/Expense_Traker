@@ -4,8 +4,28 @@
     background-color: #ffffff;
     color: #2b2a2a;
     padding: 25px;
+    border: none;
     border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.00);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.ExpenseList.dark{
+    background-color: #374151;
+    color: #ffffff;
+}
+
+.ExpenseList.dark .list-search h1,
+.ExpenseList.dark td{
+    color: #ffffff;
+}
+
+.ExpenseList.dark td{
+    background-color: #374151;
+    border-bottom-color: #4b5563;
+}
+
+.ExpenseList.dark tr:hover td{
+    background-color: #4b5563;
 }
 
 /*Header + search*/
@@ -64,6 +84,7 @@
     text-align: left;
     font-weight: 500;
 }
+
 
 /* Table Rows */
 .ExpenseList td{
@@ -135,4 +156,48 @@
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(90, 122, 205, 0.4);
 }
+
+/* Total Amount */
+.expense-total td{
+    font-weight: 600;
+    text-align: right;
+    background-color: #f4f6f8;
+    color: #2b2a2a;
+}
+
+/* Empty State */
+.no-data{
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+/* Loading and Error Messages */
+.items-message{
+    padding: 12px;
+    text-align: center;
+    color: #5A7ACD;
+}
+
+.item-erroe{
+    color: #e74c3c;
+}
+
+.ExpenseList.dark .list-help,
+.ExpenseList.dark .expense-total td,
+.ExpenseList.dark .no-data{
+    color: #d1d5db;
+}
+
+.ExpenseList.dark .expense-total td{
+    background-color: #374151;
+}
+
+.ExpenseList.dark select,
+.ExpenseList.dark input{
+    background-color: #1f2937;
+    color: #ffffff;
+    border-color: #64748b;
+}
+
 
